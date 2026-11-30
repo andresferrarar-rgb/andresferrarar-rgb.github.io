@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrés Ferrara — Diseño, Fotografía & Audiovisual</title>
+  <link rel="icon" type="image/png" href="img/logo2.png">
+  <link rel="apple-touch-icon" href="img/logo2.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <div id="intro-overlay" class="intro-overlay" onclick="switchTab('diseno')">
+    <div class="intro-stack" id="intro-stack">
+      <img class="stack-item photo" style="--x: -55px; --y: -35px; --rot: -8deg;" src="img/01-web.jpg" alt="">
+      <img class="stack-item photo" style="--x: 65px; --y: -25px; --rot: 7deg;" src="img/02-web.jpg" alt="">
+      <img class="stack-item photo" style="--x: -45px; --y: 45px; --rot: -5deg;" src="img/03-web.jpg" alt="">
+      <img class="stack-item photo" style="--x: 55px; --y: 35px; --rot: 9deg;" src="img/04-web.jpg" alt="">
+      <img class="stack-item photo" style="--x: -15px; --y: -20px; --rot: -6deg;" src="img/05-web.jpg" alt="">
+      <img class="stack-item logo-final" style="--x: 0px; --y: 0px; --rot: 0deg;" src="img/logo.png" alt="Logo">
+    </div>
+  </div>
+
+
+  <header>
+    <button class="nav-btn active" data-tab="diseno" onclick="switchTab('diseno')">Diseño</button>
+    <button class="nav-btn" data-tab="audiovisual" onclick="switchTab('audiovisual')">Audiovisual</button>
+  </header>
+
+
+  <main>
+              <section id="diseno" class="section active">
+      <div class="index-bar"><span>Índice — Diseño</span><span>02 Proyectos</span></div>
+      <div class="editorial-grid">
+        <article class="work-item" onclick="switchTab('proyecto-gilmet', 'diseno')">
+          <div class="work-img-wrap"><img src="img/gilmet-1.jpg" alt="Roberto Gilmet"></div>
+          <div class="work-meta"><div><span class="work-num">01</span><span>Roberto Gilmet — Catálogo</span></div><span class="work-cat">Diseño Editorial — Museo Blanes</span></div>
+        </article>
+
+        <article class="work-item" onclick="switchTab('proyecto-bauhaus', 'diseno')">
+          <div class="work-img-wrap"><img src="img/bauhaus-1.jpg" alt="El mundo entero es una bauhaus"></div>
+          <div class="work-meta"><div><span class="work-num">02</span><span>El mundo entero es una bauhaus</span></div><span class="work-cat">Identidad & Difusión — Museo Blanes</span></div>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="proyecto-gilmet" class="section">
+      <div class="index-bar">
+        <button class="back-btn" onclick="switchTab('diseno')">← Volver a Diseño</button>
+        <span>Museo Blanes — Catálogo</span>
+      </div>
+
+      <div class="project-header">
+        <div class="project-title-col">
+          <span class="project-num-label">01 / DISEÑO EDITORIAL</span>
+          <h1>Roberto Gilmet</h1>
+        </div>
+        <div class="project-desc-col">
+          <p>Salió!</p>
+          <p>Contento de presentarles un proyecto que costó mucho trabajo y dedicación.</p>
+          <p>Tuve el placer de diseñar junto al equipo del Museo Blanes, el catálogo de la obra que se expuso en el museo de Roberto Gilmet, gran artista exiliado que vivió y atravesó el dolor de estar fuera de su país.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-grid">
+        <div class="detail-item" onclick="openProject('gilmet', 0)">
+          <img src="img/gilmet-1.jpg" alt="Gilmet 01">
+          <span class="detail-num">01</span>
+        </div>
+        <div class="detail-item" onclick="openProject('gilmet', 1)">
+          <img src="img/gilmet-2.jpg" alt="Gilmet 02">
+          <span class="detail-num">02</span>
+        </div>
+        <div class="detail-item" onclick="openProject('gilmet', 2)">
+          <img src="img/gilmet-3.jpg" alt="Gilmet 03">
+          <span class="detail-num">03</span>
+        </div>
+        <div class="detail-item" onclick="openProject('gilmet', 3)">
+          <img src="img/gilmet-4.jpg" alt="Gilmet 04">
+          <span class="detail-num">04</span>
+        </div>
+        <div class="detail-item" onclick="openProject('gilmet', 4)">
+          <img src="img/gilmet-5.jpg" alt="Gilmet 05">
+          <span class="detail-num">05</span>
+        </div>
+        <div class="detail-item" onclick="openProject('gilmet', 5)">
+          <img src="img/gilmet-6.jpg" alt="Gilmet 06">
+          <span class="detail-num">06</span>
+        </div>
+      </div>
+    </section>
+
+        <section id="proyecto-bauhaus" class="section">
+      <div class="index-bar">
+        <button class="back-btn" onclick="switchTab('diseno')">← Volver a Diseño</button>
+        <span>Museo Blanes — Muestra Itinerante</span>
+      </div>
+
+      <div class="project-header">
+        <div class="project-title-col">
+          <span class="project-num-label">02 / IDENTIDAD & DIFUSIÓN</span>
+          <h1>El mundo entero es una bauhaus</h1>
+        </div>
+        <div class="project-desc-col">
+          <p>Difusión en distintas aplicaciones para “el mundo entero es una bauhaus” la escuela mas influyente del SXX que estuvo por tres meses en el Museo Juan Manuel Blanes de la Intendencia de Montevideo. Una muestra itinerante que recorrió todo el mundo por los 100 años de la bauhaus y que estuvo por primera vez en Montevideo.</p>
+          <p>Se desarrollaron distintas actividades y talleres que acompañaron a la muestra durante el tiempo que estuvo exhibida.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-grid">
+        <div class="detail-item" onclick="openProject('bauhaus', 0)"><img src="img/bauhaus-1.jpg" alt="Bauhaus 01"><span class="detail-num">01</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 1)"><img src="img/bauhaus-2.jpg" alt="Bauhaus 02"><span class="detail-num">02</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 2)"><img src="img/bauhaus-3.jpg" alt="Bauhaus 03"><span class="detail-num">03</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 3)"><img src="img/bauhaus-4.jpg" alt="Bauhaus 04"><span class="detail-num">04</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 4)"><img src="img/bauhaus-5.jpg" alt="Bauhaus 05"><span class="detail-num">05</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 5)"><img src="img/bauhaus-6.jpg" alt="Bauhaus 06"><span class="detail-num">06</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 6)"><img src="img/bauhaus-7.jpg" alt="Bauhaus 07"><span class="detail-num">07</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 7)"><img src="img/bauhaus-8.jpg" alt="Bauhaus 08"><span class="detail-num">08</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 8)"><img src="img/bauhaus-9.jpg" alt="Bauhaus 09"><span class="detail-num">09</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 9)"><img src="img/bauhaus-10.jpg" alt="Bauhaus 10"><span class="detail-num">10</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 10)"><img src="img/bauhaus-11.jpg" alt="Bauhaus 11"><span class="detail-num">11</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 11)"><img src="img/bauhaus-12.jpg" alt="Bauhaus 12"><span class="detail-num">12</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 12)"><img src="img/bauhaus-13.jpg" alt="Bauhaus 13"><span class="detail-num">13</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 13)"><img src="img/bauhaus-14.jpg" alt="Bauhaus 14"><span class="detail-num">14</span></div>
+        <div class="detail-item" onclick="openProject('bauhaus', 14)"><img src="img/bauhaus-15.jpg" alt="Bauhaus 15"><span class="detail-num">15</span></div>
+      </div>
+    </section>
+
+        <section id="fotografia" class="section">
+      <div class="index-bar"><span>Índice — Fotografía</span><span>03 Series</span></div>
+      <div class="photo-grid">
+        <div class="photo-card" onclick="switchTab('serie-retratos', 'fotografia')">
+          <div class="photo-caption"><span>01 / Retratos</span><span>01</span></div>
+          <img src="img/retrato20.jpg" alt="Retratos">
+        </div>
+        <div class="photo-card" onclick="switchTab('serie-habitantes', 'fotografia')">
+          <div class="photo-caption"><span>02 / Habitantes</span><span>02</span></div>
+          <img src="img/habitantes23.jpg" alt="Habitantes">
+        </div>
+        <div class="photo-card" onclick="switchTab('serie-margenes', 'fotografia')">
+          <div class="photo-caption"><span>03 / Márgenes</span><span>03</span></div>
+          <img src="img/margen8.jpg" alt="Márgenes">
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+        <section id="serie-retratos" class="section">
+      <div class="index-bar">
+        <button class="back-btn" onclick="switchTab('fotografia')">← Volver a Fotografía</button>
+        <span>31 Imágenes</span>
+      </div>
+
+      <div class="project-header">
+        <div class="project-title-col">
+          <span class="project-num-label">01 / FOTOGRAFÍA</span>
+          <h1>Retratos</h1>
+        </div>
+      </div>
+
+      <div class="photo-masonry">
+        <div class="detail-item" onclick="openProject('retratos', 0)"><img loading="lazy" src="img/retrato1.jpg" alt="Retrato 01"><span class="detail-num">01</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 1)"><img loading="lazy" src="img/retrato2.jpg" alt="Retrato 02"><span class="detail-num">02</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 2)"><img loading="lazy" src="img/retrato3.jpg" alt="Retrato 03"><span class="detail-num">03</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 3)"><img loading="lazy" src="img/retrato4.jpg" alt="Retrato 04"><span class="detail-num">04</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 4)"><img loading="lazy" src="img/retrato5.jpg" alt="Retrato 05"><span class="detail-num">05</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 5)"><img loading="lazy" src="img/retrato6.jpg" alt="Retrato 06"><span class="detail-num">06</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 6)"><img loading="lazy" src="img/retrato7.jpg" alt="Retrato 07"><span class="detail-num">07</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 7)"><img loading="lazy" src="img/retrato8.jpg" alt="Retrato 08"><span class="detail-num">08</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 8)"><img loading="lazy" src="img/retrato9.jpg" alt="Retrato 09"><span class="detail-num">09</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 9)"><img loading="lazy" src="img/retrato10.jpg" alt="Retrato 10"><span class="detail-num">10</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 10)"><img loading="lazy" src="img/retrato11.jpg" alt="Retrato 11"><span class="detail-num">11</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 11)"><img loading="lazy" src="img/retrato12.jpg" alt="Retrato 12"><span class="detail-num">12</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 12)"><img loading="lazy" src="img/retrato13.jpg" alt="Retrato 13"><span class="detail-num">13</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 13)"><img loading="lazy" src="img/retrato14.jpg" alt="Retrato 14"><span class="detail-num">14</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 14)"><img loading="lazy" src="img/retrato15.jpg" alt="Retrato 15"><span class="detail-num">15</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 15)"><img loading="lazy" src="img/retrato16.jpg" alt="Retrato 16"><span class="detail-num">16</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 16)"><img loading="lazy" src="img/retrato17.jpg" alt="Retrato 17"><span class="detail-num">17</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 17)"><img loading="lazy" src="img/retrato18.jpg" alt="Retrato 18"><span class="detail-num">18</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 18)"><img loading="lazy" src="img/retrato19.jpg" alt="Retrato 19"><span class="detail-num">19</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 19)"><img loading="lazy" src="img/retrato20.jpg" alt="Retrato 20"><span class="detail-num">20</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 20)"><img loading="lazy" src="img/retrato21.jpg" alt="Retrato 21"><span class="detail-num">21</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 21)"><img loading="lazy" src="img/retrato22.jpg" alt="Retrato 22"><span class="detail-num">22</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 22)"><img loading="lazy" src="img/retrato23.jpg" alt="Retrato 23"><span class="detail-num">23</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 23)"><img loading="lazy" src="img/retrato24.jpg" alt="Retrato 24"><span class="detail-num">24</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 24)"><img loading="lazy" src="img/retrato25.jpg" alt="Retrato 25"><span class="detail-num">25</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 25)"><img loading="lazy" src="img/retrato26.jpg" alt="Retrato 26"><span class="detail-num">26</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 26)"><img loading="lazy" src="img/retrato27.jpg" alt="Retrato 27"><span class="detail-num">27</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 27)"><img loading="lazy" src="img/retrato28.jpg" alt="Retrato 28"><span class="detail-num">28</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 28)"><img loading="lazy" src="img/retrato29.jpg" alt="Retrato 29"><span class="detail-num">29</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 29)"><img loading="lazy" src="img/retrato30.jpg" alt="Retrato 30"><span class="detail-num">30</span></div>
+        <div class="detail-item" onclick="openProject('retratos', 30)"><img loading="lazy" src="img/retrato31.jpg" alt="Retrato 31"><span class="detail-num">31</span></div>
+      </div>
+    </section>
+
+    <section id="serie-habitantes" class="section">
+      <div class="index-bar">
+        <button class="back-btn" onclick="switchTab('fotografia')">← Volver a Fotografía</button>
+        <span>26 Imágenes</span>
+      </div>
+
+      <div class="project-header">
+        <div class="project-title-col">
+          <span class="project-num-label">02 / FOTOGRAFÍA</span>
+          <h1>Habitantes</h1>
+        </div>
+      </div>
+
+      <div class="photo-masonry">
+        <div class="detail-item" onclick="openProject('habitantes', 0)"><img loading="lazy" src="img/habitantes1.jpg" alt="Habitantes 01"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 1)"><img loading="lazy" src="img/habitantes2.jpg" alt="Habitantes 02"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 2)"><img loading="lazy" src="img/habitantes3.jpg" alt="Habitantes 03"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 3)"><img loading="lazy" src="img/habitantes4.jpg" alt="Habitantes 04"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 4)"><img loading="lazy" src="img/habitantes5.jpg" alt="Habitantes 05"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 5)"><img loading="lazy" src="img/habitantes6.jpg" alt="Habitantes 06"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 6)"><img loading="lazy" src="img/habitantes7.jpg" alt="Habitantes 07"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 7)"><img loading="lazy" src="img/habitantes8.jpg" alt="Habitantes 08"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 8)"><img loading="lazy" src="img/habitantes9.jpg" alt="Habitantes 09"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 9)"><img loading="lazy" src="img/habitantes10.jpg" alt="Habitantes 10"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 10)"><img loading="lazy" src="img/habitantes11.jpg" alt="Habitantes 11"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 11)"><img loading="lazy" src="img/habitantes12.jpg" alt="Habitantes 12"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 12)"><img loading="lazy" src="img/habitantes13.jpg" alt="Habitantes 13"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 13)"><img loading="lazy" src="img/habitantes14.jpg" alt="Habitantes 14"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 14)"><img loading="lazy" src="img/habitantes15.jpg" alt="Habitantes 15"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 15)"><img loading="lazy" src="img/habitantes16.jpg" alt="Habitantes 16"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 16)"><img loading="lazy" src="img/habitantes17.jpg" alt="Habitantes 17"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 17)"><img loading="lazy" src="img/habitantes18.jpg" alt="Habitantes 18"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 18)"><img loading="lazy" src="img/habitantes19.jpg" alt="Habitantes 19"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 19)"><img loading="lazy" src="img/habitantes20.jpg" alt="Habitantes 20"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 20)"><img loading="lazy" src="img/habitantes21.jpg" alt="Habitantes 21"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 21)"><img loading="lazy" src="img/habitantes22.jpg" alt="Habitantes 22"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 22)"><img loading="lazy" src="img/habitantes23.jpg" alt="Habitantes 23"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 23)"><img loading="lazy" src="img/habitantes24.jpg" alt="Habitantes 24"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 24)"><img loading="lazy" src="img/habitantes25.jpg" alt="Habitantes 25"></div>
+        <div class="detail-item" onclick="openProject('habitantes', 25)"><img loading="lazy" src="img/habitantes26.jpg" alt="Habitantes 26"></div>
+      </div>
+    </section>
+        <section id="serie-margenes" class="section">
+      <div class="index-bar">
+        <button class="back-btn" onclick="switchTab('fotografia')">← Volver a Fotografía</button>
+        <span>16 Imágenes</span>
+      </div>
+
+      <div class="project-header">
+        <div class="project-title-col">
+          <span class="project-num-label">03 / FOTOGRAFÍA</span>
+          <h1>Márgenes</h1>
+        </div>
+      </div>
+
+      <div class="photo-masonry">
+        <div class="detail-item" onclick="openProject('margenes', 0)"><img loading="lazy" src="img/margen1.jpg" alt="Márgenes 01"></div>
+        <div class="detail-item" onclick="openProject('margenes', 1)"><img loading="lazy" src="img/margen2.jpg" alt="Márgenes 02"></div>
+        <div class="detail-item" onclick="openProject('margenes', 2)"><img loading="lazy" src="img/margen3.jpg" alt="Márgenes 03"></div>
+        <div class="detail-item" onclick="openProject('margenes', 3)"><img loading="lazy" src="img/margen4.jpg" alt="Márgenes 04"></div>
+        <div class="detail-item" onclick="openProject('margenes', 4)"><img loading="lazy" src="img/margen5.jpg" alt="Márgenes 05"></div>
+        <div class="detail-item" onclick="openProject('margenes', 5)"><img loading="lazy" src="img/margen6.jpg" alt="Márgenes 06"></div>
+        <div class="detail-item" onclick="openProject('margenes', 6)"><img loading="lazy" src="img/margen7.jpg" alt="Márgenes 07"></div>
+        <div class="detail-item" onclick="openProject('margenes', 7)"><img loading="lazy" src="img/margen8.jpg" alt="Márgenes 08"></div>
+        <div class="detail-item" onclick="openProject('margenes', 8)"><img loading="lazy" src="img/margen9.jpg" alt="Márgenes 09"></div>
+        <div class="detail-item" onclick="openProject('margenes', 9)"><img loading="lazy" src="img/margen10.jpg" alt="Márgenes 10"></div>
+        <div class="detail-item" onclick="openProject('margenes', 10)"><img loading="lazy" src="img/margen11.jpg" alt="Márgenes 11"></div>
+        <div class="detail-item" onclick="openProject('margenes', 11)"><img loading="lazy" src="img/margen12.jpg" alt="Márgenes 12"></div>
+        <div class="detail-item" onclick="openProject('margenes', 12)"><img loading="lazy" src="img/margen13.jpg" alt="Márgenes 13"></div>
+        <div class="detail-item" onclick="openProject('margenes', 13)"><img loading="lazy" src="img/margen14.jpg" alt="Márgenes 14"></div>
+        <div class="detail-item" onclick="openProject('margenes', 14)"><img loading="lazy" src="img/margen15.jpg" alt="Márgenes 15"></div>
+        <div class="detail-item" onclick="openProject('margenes', 15)"><img loading="lazy" src="img/margen16.jpg" alt="Márgenes 16"></div>
+      </div>
+    </section>
+
+
+
+         <section id="audiovisual" class="section">
+      <div class="index-bar"><span>Índice — Audiovisual</span><span>En desarrollo</span></div>
+      <div class="av-list">
+        <article class="av-item">
+          <div class="av-frame av-placeholder">
+            <span>Página en construcción</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="filmography-section">
+        <h2 class="filmography-title">Filmografía</h2>
+
+        <div class="filmography-grid">
+          <div class="filmography-group">
+            <h3>Cimarrón</h3>
+            <p class="filmography-sub">Participación en series/películas para Amazon Prime Video</p>
+            <ul class="filmography-list">
+              <li><span>Lov3</span> / Video Assist, primera Unidad.</li>
+              <li><span>Cromañón</span> / 2do Asistente de Cámara.</li>
+              <li><span>Barra Brava primera temporada</span> / Participación como 2do Asistente de Cámara, segunda unidad.</li>
+              <li><span>Barra Brava segunda temporada</span> / Video Assist, primera unidad.</li>
+              <li><span>Impuros</span> / Participación como Video Assist.</li>
+              <li><span>IOSI</span> / Video Assist, primera unidad.</li>
+              <li><span>Como el mar</span> / Video Assist, primera unidad.</li>
+            </ul>
+          </div>
+
+          <div class="filmography-side">
+            <div class="filmography-group">
+              <h3>Oriental</h3>
+              <p class="filmography-sub">Participación en series para Netflix.</p>
+              <ul class="filmography-list">
+                <li><span>Senna</span> / Video Assist, primera unidad.</li>
+              </ul>
+            </div>
+
+            <div class="filmography-group">
+              <h3>Warner Bros Pictures Argentina</h3>
+              <ul class="filmography-list">
+                <li><span>En la Mira</span> / Video, primera unidad.</li>
+              </ul>
+            </div>
+
+            <div class="filmography-group">
+              <h3>Pampa Films</h3>
+              <ul class="filmography-list">
+                <li><span>El novio de mamá</span> / 2do Asistente de Cámara.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+        <section id="contacto" class="section">
+      <div class="index-bar"><span>Información & Contacto</span><span>MVD — UY</span></div>
+      
+      <div class="contact-top-block">
+        <img class="bio-photo" src="img/contacto.jpg" alt="Andrés Ferrara">
+        <div class="links-column">
+          <a class="contact-row" href="https://wa.me" target="_blank"><span>WhatsApp</span><span class="arrow"><span class="link-detail">+598 098 502 305 </span>→</span></a>
+          <a class="contact-row" href="https://instagram.com" target="_blank"><span>Instagram</span><span class="arrow"><span class="link-detail">@adres_ferr </span>→</span></a>
+          <a class="contact-row" href="https://behance.net" target="_blank"><span>Behance</span><span class="arrow"><span class="link-detail">Andrés Ferrara </span>→</span></a>
+        </div>
+      </div>
+
+      <div class="bio-column">
+        <h2>Andrés Ferrara</h2>
+        <p>Realizador audiovisual egresado de la escuela de cine Dodecá, fotógrafo y diseñador formado en Comunicación Visual (FADU-Udelar). A lo largo de mi trayectoria he articulado estos lenguajes combinando el diseño estratégico de contenidos con una base técnica.</p>
+        <p>En el ámbito institucional y cultural, integré el equipo de comunicación del MVOTMA diseñando soportes visuales de difusión, y durante seis años desarrollé estrategias de comunicación educativa y difusión junto al equipo de Revaso. Asimismo, formé parte del departamento de comunicación del Museo Juan Manuel Blanes, participando en campañas de difusión y en el diseño editorial de catálogos de arte para sus exposiciones.</p>
+        <p>Desde 2020 integro equipos de rodaje en series y largometrajes de la industria audiovisual, sumando experiencia en producciones internacionales dentro del departamento de cámara como <em>video assist</em> y segundo asistente de cámara (2nd AC). En paralelo, desarrollo proyectos como productor y director de fotografía en ChesterFilms.</p>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <button class="nav-btn" data-tab="fotografia" onclick="switchTab('fotografia')">Fotografía</button>
+    <button class="nav-btn" data-tab="contacto" onclick="switchTab('contacto')">Contacto</button>
+  </footer>
+
+
+   <div id="lightbox" class="lightbox">
+    <div class="lb-top">
+      <span id="lb-counter">01 / 06</span>
+      <button class="lb-close" onclick="closeLb()">CERRAR [ESC]</button>
+    </div>
+    <div class="lb-stage"><img id="lb-img" src="" alt=""></div>
+    <div class="lb-bottom">
+      <span id="lb-cap">Gilmet</span>
+            <div class="lb-controls">
+        <span class="lb-nav" onclick="changeSlide(-1)" role="button" aria-label="Anterior">←</span>
+        <span class="lb-nav" onclick="changeSlide(1)" role="button" aria-label="Siguiente">→</span>
+      </div>
+∫
+    </div>
+  </div>
+
+
+    <script>
+        function switchTab(id, navHighlight) {
+      document.getElementById('intro-overlay').classList.add('hidden');
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      const activeKey = navHighlight || id;
+      const navBtn = document.querySelector(`.nav-btn[data-tab="${activeKey}"]`);
+      if (navBtn) navBtn.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+
+           const projects = {
+      gilmet: [
+        { src: 'img/gilmet-1.jpg', title: '01 — Roberto Gilmet' },
+        { src: 'img/gilmet-2.jpg', title: '01 — Roberto Gilmet' },
+        { src: 'img/gilmet-3.jpg', title: '01 — Roberto Gilmet' },
+        { src: 'img/gilmet-4.jpg', title: '01 — Roberto Gilmet' },
+        { src: 'img/gilmet-5.jpg', title: '01 — Roberto Gilmet' },
+        { src: 'img/gilmet-6.jpg', title: '01 — Roberto Gilmet' }
+      ],
+      bauhaus: [
+        { src: 'img/bauhaus-1.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-2.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-3.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-4.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-5.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-6.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-7.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-8.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-9.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-10.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-11.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-12.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-13.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-14.jpg', title: '02 — El mundo entero es una bauhaus' },
+        { src: 'img/bauhaus-15.jpg', title: '02 — El mundo entero es una bauhaus' }
+      ],
+      retratos: Array.from({ length: 31 }, (_, i) => ({
+        src: `img/retrato${i + 1}.jpg`,
+        title: '01 — Retratos'
+      })),
+            habitantes: Array.from({ length: 26 }, (_, i) => ({
+        src: `img/habitantes${i + 1}.jpg`,
+        title: '02 — Habitantes'
+      })),
+      margenes: Array.from({ length: 16 }, (_, i) => ({
+        src: `img/margen${i + 1}.jpg`,
+        title: '03 — Márgenes'
+      }))
+
+    };
+
+
+
+    let currentList = [];
+    let currentIdx = 0;
+
+    function openProject(key, index) {
+      currentList = projects[key];
+      currentIdx = index;
+      renderLightbox();
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function openLb(src, cap) {
+      currentList = [{ src, title: cap }];
+      currentIdx = 0;
+      renderLightbox();
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function renderLightbox() {
+      const item = currentList[currentIdx];
+      document.getElementById('lb-img').src = item.src;
+      document.getElementById('lb-cap').textContent = item.title;
+      const num = String(currentIdx + 1).padStart(2, '0');
+      const total = String(currentList.length).padStart(2, '0');
+      document.getElementById('lb-counter').textContent = `${num} / ${total}`;
+    }
+
+    function changeSlide(dir) {
+      if (currentList.length <= 1) return;
+      currentIdx = (currentIdx + dir + currentList.length) % currentList.length;
+      renderLightbox();
+    }
+
+    function closeLb() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('lightbox').classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowRight') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+
+    let zCounter = 1;
+    let currentStep = 0;
+
+    function playNextItem() {
+      const list = Array.from(document.querySelectorAll('#intro-stack .stack-item'));
+      const cycleDuration = 10500;
+      const stepTime = cycleDuration / list.length;
+
+      const el = list[currentStep];
+
+      el.style.transition = 'none';
+      el.classList.remove('visible');
+      el.style.zIndex = zCounter++;
+
+      void el.offsetWidth;
+      el.style.transition = '';
+      el.classList.add('visible');
+
+      currentStep = (currentStep + 1) % list.length;
+      setTimeout(playNextItem, stepTime);
+    }
+
+    window.addEventListener('DOMContentLoaded', playNextItem);
+  </script>
+
+</body>
+</html>
